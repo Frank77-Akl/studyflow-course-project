@@ -2,6 +2,10 @@
 
 StudyFlow 是一个使用原生 HTML、CSS 和 JavaScript 开发的学习计划与专注统计工具，用于展示前端基础能力在完整小产品中的综合运用。
 
+## 在线体验
+
+<https://frank77-akl.github.io/studyflow-course-project/>
+
 ## 界面预览
 
 | 桌面端 | 深色主题 |
